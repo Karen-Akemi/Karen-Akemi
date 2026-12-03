@@ -29,7 +29,13 @@ Estudante de **Data Science na FIAP** (conclusão em dez/2026), com foco em **an
 
 ### 🏅 Certificações
 
-FIAP, Nível Ouro: Análise e Visualização de Dados (2026) · Arquitetura de Analytics e Big Data (2025) · Modelagem, Programação e Qualidade de Dados (2025)
+FIAP, Nível Ouro: 
+
+· Análise e Visualização de Dados (2026) 
+
+· Arquitetura de Analytics e Big Data (2025) 
+
+· Modelagem, Programação e Qualidade de Dados (2025)
 
 ---
 
